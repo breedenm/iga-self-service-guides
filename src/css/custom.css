@@ -1,0 +1,27 @@
+/* Brand color matches the app's default (#4c6ef5). */
+:root {
+  --ifm-color-primary: #3b5bdb;
+  --ifm-color-primary-dark: #3451c6;
+  --ifm-color-primary-darker: #314cbb;
+  --ifm-color-primary-darkest: #283f9a;
+  --ifm-color-primary-light: #5470e0;
+  --ifm-color-primary-lighter: #607ae2;
+  --ifm-color-primary-lightest: #8296e8;
+  --ifm-code-font-size: 95%;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #748ffc;
+  --ifm-color-primary-dark: #5677fb;
+  --ifm-color-primary-darker: #476afb;
+  --ifm-color-primary-darkest: #1a47f9;
+  --ifm-color-primary-light: #92a7fd;
+  --ifm-color-primary-lighter: #a1b3fd;
+  --ifm-color-primary-lightest: #cdd7fe;
+}
+/* Screenshots: a light border so white UI doesn't melt into the page. */
+.markdown img {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 6px;
+}
+/* Exact labels from the app's screens. */
+.markdown kbd { font-size: 0.85em; }
