@@ -51,16 +51,16 @@ Reviews usually start on a schedule. You can also start one.
 1. In the sidebar, select **Access reviews**.
 2. Select **Launch review**.
 3. Choose the **Application**. A **Name** is filled in for you.
-4. Set **Due in (days)**: between 1 and 90.
+4. Set **Due in (days)**: between 7 and 60. If the application already has an open review, complete that one first.
 5. Select **Launch**.
 
-**What happens next:** the review starts at once. The reviewers get an email. It includes everyone who has access to the application, except automatic access. The next scheduled review is counted from this one.
+**What happens next:** the review starts at once. The reviewers get an email. It includes everyone who has access to the application, except automatic access that a rule still gives them. The next scheduled review is counted from this one.
 
 ## Confirm automatic-access rules
 
 Some access is given automatically, for example to everyone in a department. About once a year, you confirm that each of these rules for your application is still right. The review is called **Birthright rule review**. See [Reviews of automatic-access rules](reviews/review-access.md#reviews-of-automatic-access-rules).
 
-You can keep the access in the rule, or ask the IAM team to change the rule or take the access out. High-risk access is checked every 6 months. You can't change a rule yourself, or who qualifies for access. Contact your IAM team for that.
+You can keep the access in the rule, or ask the IAM team to change the rule or take the access out. If they change the rule, you confirm that it's right now. You also get an email whenever a rule starts to give your application's access to more people. High-risk access is checked every 6 months. You can't change a rule yourself, or who qualifies for access. Contact your IAM team for that.
 
 ## The Audit log
 

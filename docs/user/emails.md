@@ -40,6 +40,12 @@ Emails never have approve or reject buttons, and never ask you to reply with a d
 | **Overdue review escalated** | A review is overdue and its items have been sent to you. |
 | **Mover review** | Someone who reports to you has changed job. See [Mover reviews](reviews/mover-reviews.md). |
 
+## If you own an application
+
+| Email | When |
+|---|---|
+| **Birthright rule gives an application's access to more people** | A rule that gives your application's access automatically was changed to reach more people. If it isn't right, tell your IAM team. |
+
 ## Out of office
 
 | Email | When |

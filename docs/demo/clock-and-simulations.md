@@ -57,7 +57,7 @@ This is how *movers* (a job change) and *leavers* (an account disabled or expire
 1. Sign in as **Avery Stone**, open **Birthright rules**, and select **Finance – GL inquiry**. It has run for 3 of 7 days. Its report shows what making it active would do.
 2. Select **Edit** and choose **Active**. The app won't let you save it yet. Close the editor.
 3. In **Directory**, open **Sasha Burke**, select **Simulate AD change**, and move them to **Finance**. The rule's report now says it would grant them the access, but nothing changes.
-4. Under **Demo**, choose **Advance 7 days**. Then make the rule **Active**.
+4. Under **Demo**, choose **Advance 7 days**. Then make the rule **Active**. It gives more people access, so it goes to **Pending changes**. Switch to **Jordan Lee**, select **Show impact** to see who gets it, and approve it. Then switch back to Avery.
 5. Set **IT employees – remote access** to **Off**. This removes access from more people than the circuit-breaker limit, so it goes to **Pending changes**. **Jordan Lee** can approve it.
 
 ## Review a birthright rule as an application owner
@@ -70,7 +70,7 @@ This is how *movers* (a job change) and *leavers* (an account disabled or expire
 
 **What happens next:** six people lose *Standard VPN*. The rule is still **Active**, and is marked **Grants nothing**.
 
-To show **Request change** instead, use *Finance – department share* and ask to leave out contractors. As Avery, select **Open the rule**, add the criterion *Employee type is one of Employee*, and then select **Mark as done**.
+To show **Request change** instead, use *Finance – department share* and ask to leave out contractors. As Avery, select **Open the rule**, add the criterion *Employee type is one of Employee*, and save. Go back to **Pending changes** and select **Mark as done**. Switch back to Skyler: the row says **Confirm the change**. Select **Keep**.
 
 ## Pretend someone changed a group directly in AD
 

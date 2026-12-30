@@ -21,7 +21,7 @@ Each rule has a **Mode**, shown in the **Status** column.
 | **Report only** | Works out what it *would* do, but changes nothing. New rules start here. |
 | **Active** | Gives and removes access. |
 
-Switching an **Active** rule back to **Report only** stops it at once. People keep the access it already gave, except leavers, who still lose it.
+Switching an **Active** rule back to **Report only** stops it at once. People keep the access it already gave, except leavers, who still lose it. The access is then checked in the application's [access reviews](review-schedule/schedules.md#whats-reviewed).
 
 ## How rules are applied
 
@@ -43,12 +43,12 @@ The app *reconciles* the **Active** rules continuously: after every change, afte
 7. Under **When a user stops matching (mover)**, choose:
    - **Remove immediately**
    - **Grace period**: remove after 1 to 90 days. If they match again before then, the removal is cancelled.
-   - **Keep & flag for review**: keep it, and list it for someone to decide.
+   - **Keep & flag for review**: keep it, and include it in the next access review of the application.
 8. Optional: add **Exclusions**: people who never get this rule's access, even if they match.
 9. Check the impact. See [The impact preview](#the-impact-preview).
 10. Select **Save** (in **Report only**) or **Save & apply**.
 
-**What happens next:** in **Report only**, nothing changes and the rule starts its report. An **Active** rule is applied at once: access is granted or removed as the preview showed. If the change would remove access from too many people, it [waits for a second administrator](#safeguards) instead. Everything is recorded in the audit log.
+**What happens next:** in **Report only**, nothing changes and the rule starts its report. An **Active** rule is applied at once: access is granted or removed as the preview showed. If the change gives more people access, or would remove it from too many, it [waits for a second administrator](#safeguards) instead. Everything is recorded in the audit log.
 
 ## Read the report
 
@@ -68,9 +68,9 @@ A rule must run in **Report only** for a minimum time first: 7 days by default. 
 2. When the status shows **can be made active**, select the pencil icon.
 3. Set **Mode** to **Active**.
 4. Check **Impact if saved**.
-5. Select **Save & apply**.
+5. Select **Save & apply**. If the rule would give anyone access, write a justification and submit it for approval.
 
-**What happens next:** the rule gives and removes access at once, and the report is cleared.
+**What happens next:** once a second administrator approves it under [Pending changes](basics/pending-changes.md), the rule gives and removes access at once, and the report is cleared. The application's owners and delegates get an email.
 
 The minimum time starts again if you change who a **Report only** rule applies to (criteria or exclusions) or what it grants. A rule that's **Off** must run in **Report only** again before it can be **Active**.
 
@@ -98,6 +98,15 @@ The **Safeguards** card on **Birthright rules** holds two limits.
 | **Circuit-breaker limit (% of enabled accounts)** | 5 | 1 to 50 | A rule change that would remove access from more people than this needs a second administrator. |
 
 The circuit breaker covers editing, turning off and deleting a rule, and making it active. It counts people who would lose access now or after a grace period.
+
+### Giving more people access
+
+A change that gives more people access always needs a second administrator, whatever the number. That covers:
+
+- making a rule **Active** when it would give anyone access
+- widening an **Active** rule: looser criteria, more entitlements or fewer exclusions, even if nobody extra matches today
+
+The editor tells you before you save. When the change is applied, the owners and delegates of each affected application get an email. Making a rule stricter, or changing its name or description, saves at once.
 
 ### Change the safeguards
 
@@ -129,7 +138,7 @@ Use **Edit** and **Delete** at the top of the page.
 - **Eligibility and SoD still apply.** A matching person who fails them is skipped and listed as an exception. They're never granted it automatically.
 - **Critical access and IGA roles can't be birthright.** They must be requested. If an entitlement is in a rule, take it out before you raise its risk to Critical.
 - **Birthright access can't be removed or end-dated directly.** Exclude the person from the rule instead. This needs a justification and is audited. See [Assign and remove access](directory/assign-and-revoke.md#automatic-birthright-access).
-- **Access reviews skip birthright access.** The application's owners review the rule instead, and can ask IAM to change it or take their access out of it. See [Authority and birthright reviews](review-schedule/authority-and-birthright.md).
+- **Access reviews skip birthright access while a rule covers the person.** The application's owners review the rule instead, and can ask IAM to change it or take their access out of it. Access that stays after the rule stops covering someone is included in access reviews. See [Authority and birthright reviews](review-schedule/authority-and-birthright.md).
 - **Protected groups are skipped.** See [Write scope and protected groups](ad-connection/write-scope.md).
 
 ## Below the rules

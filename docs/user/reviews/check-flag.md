@@ -18,6 +18,8 @@ To see only these items, turn on **Needs a closer look**.
 | **Separation-of-duties conflict with…** | They hold two kinds of access that are normally kept apart. | Check that an exception was approved and still applies. If there's no end date, keep it only after an end date is set. |
 | **Added outside this app** | Nobody requested or approved it in Access Self-Service. | Revoke unless you know why they have it. |
 | **Has this through nested group…** | They get the access through another team's group. **Revoke** is turned off for this item. | Keep it, or ask an administrator to fix it. See [AD drift](../../admin/ad-drift.md). |
+| **No birthright rule gives them this any more** | They got it automatically, but their job or the rule has changed. | Revoke, unless they still need it. |
+| **Birthright rule … also gives them this** | Revoking wouldn't work, because the rule would give it straight back. **Revoke** is turned off for this item. | Keep it, or ask an administrator to exclude the person from the rule. |
 | **Assigned with an override** | An administrator gave it and skipped a check. | Check the reason. |
 | **Not reviewed last time** | The last review ran out of time and kept it automatically. | Decide carefully this time. |
 

@@ -13,7 +13,7 @@ sidebar_position: 1
 
 A scheduled review of an application covers everyone who holds any of its entitlements, whether they requested it, were assigned it, or had it before the app started managing it. That includes entitlements that aren't requestable.
 
-It doesn't include **birthright** access. Its rule is reviewed instead.
+It doesn't include **birthright** access while an active rule covers the person. The rule is reviewed instead. Birthright access that stays after that is included, marked **Check**. For example, the person moved and the rule is set to **Keep & flag for review**, or the rule went back to **Report only**.
 
 ## Set the default
 

@@ -20,6 +20,7 @@ Every email has a plain-text message and a link to the item in the app. Each kin
 | Reviews | **Mover review** | The person's new manager |
 | Administration | **Change waiting for a second administrator** | Administrators who can approve it |
 | Administration | **Change approved or rejected** | The administrator who proposed it |
+| Administration | **Birthright rule gives an application's access to more people** | The application's owners and delegates |
 | Administration | **SSO credential expiring in 30, 14 and 7 days** | Sign-in administrators |
 | Administration | **New AD drift found (at most daily)** | AD connection administrators |
 | Administration | **Out-of-office cover set up** | The person covering |

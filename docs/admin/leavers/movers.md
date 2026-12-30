@@ -12,7 +12,7 @@ The **Movers** settings are on the **Leavers** page. You need **Edit configurati
 ## What's in a mover review
 
 - The person's **requested, assigned and imported** access.
-- Not **birthright** access: its rules already followed the move.
+- Not **birthright** access, because its rules already followed the move. The exception is access that a rule keeps although the person no longer matches it (**Keep & flag for review**).
 - Access through a nested group is listed, but can only be kept.
 - IGA administrator roles go to IAM, not the manager.
 

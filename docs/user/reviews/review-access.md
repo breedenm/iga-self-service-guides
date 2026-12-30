@@ -39,9 +39,9 @@ Each row is one person and one piece of access.
    ![A review item with its details open](/img/user/review-item.png)
 3. Choose:
    - **Keep** if the person's current job needs it.
-   - **Revoke** if it doesn't, or if you can't tell why they have it. Write a **Reason**, then select **Mark for revocation**.
+   - **Revoke** if it doesn't, or if you can't tell why they have it. Write a **Reason**, then select **Mark for revocation**. For High and Critical risk access the button is **Revoke now**, because the access is removed straight away.
 
-You can change your mind until the review is completed. Select the other button.
+You can change your mind until the review is completed. Select the other button. The exception is High and Critical risk access that you revoked: it's already gone, so the person has to request it again.
 
 :::tip Not sure?
 Ask the person's manager. If you revoke something someone needs, they can request it again.
@@ -85,7 +85,7 @@ Each row is one rule and the access it gives to one application. If a rule gives
 
 **What happens next:** after a request, nothing changes yet. The row shows **Change requested** or **Removal requested**, and **Waiting for IAM**. You get an email when the IAM team has decided.
 
-- **Changed:** the IAM team edited the rule. The row shows what changed.
+- **Changed:** the IAM team edited the rule. The row comes back to you, marked **Confirm the change**, and shows what changed. Choose **Keep** if the rule is right now, or send another request.
 - **Approved:** the rule stops giving this access, and people lose it as the row described. The rule stays on, along with anything else it gives.
 - **Rejected:** nothing changes. The row shows the reason.
 
@@ -106,7 +106,7 @@ You can change your decision until the IAM team decides.
 
 When every item is decided, an application owner selects **Complete & apply**. For a **Birthright rule review**, the IAM team does this.
 
-**What happens next:** revoked access is removed. Each person sees what was removed, and your reason, on their [My access](../my-access.md) page, and they get an email. Kept access shows as **Confirmed** with the date.
+**What happens next:** revoked access that wasn't already removed is removed now. Each person sees what was removed, and your reason, on their [My access](../my-access.md) page, and they get an email. Kept access shows as **Confirmed** with the date.
 
 :::warning Don't include patient information
 Reasons are kept in the audit log and shown to the person. Never include patient information.

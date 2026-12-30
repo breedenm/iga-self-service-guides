@@ -35,12 +35,12 @@ There's one item for each rule and application, decided by that application's ow
 You need **Edit configuration**.
 
 1. In the sidebar, select **Pending changes**. The request shows **What should change**.
-2. Select **Open the rule**, then **Edit**, and make the change. If it would remove access from too many people, it needs a second administrator first.
+2. Select **Open the rule**, then **Edit**, and make the change. If it gives more people access, or would remove it from too many, it needs a second administrator first.
 3. Go back to **Pending changes** and select **Mark as done**, then confirm.
 
 If you don't agree, select **Reject** and write a reason.
 
-**What happens next:** the owner gets an email with what changed, and the review shows it. You can't mark a request as done until who gets the access, what the rule gives, its exclusions, its mode or its removal setting has changed.
+**What happens next:** the owner gets an email with what changed, and the item goes back to them, marked **Confirm the change**. They choose **Keep** if the rule is right now, or ask again. You can't confirm it yourself if you marked it as done. You can't mark a request as done until who gets the access, what the rule gives, its exclusions, its mode or its removal setting has changed.
 
 ### Decide a removal request
 
@@ -50,13 +50,13 @@ You need **Edit configuration**.
 2. Read the request. It shows the access to remove, how many people lose it and when, what the rule still gives, and the owner's **Reason**.
 3. Select **Approve**, then confirm. Or select **Reject** and write a reason, which the owner sees.
 
-**What happens next:** if you approve, the entitlements leave the rule at once. People lose the access according to the rule's removal setting, unless another rule still gives it to them. The rule stays **Active**. If it has no entitlements left, it's marked **Grants nothing**: add others, turn it off or delete it.
+**What happens next:** if you approve, the entitlements leave the rule at once. People lose the access according to the rule's removal setting, unless another rule still gives it to them. If the setting is **Keep & flag for review**, they keep it until the application's next [access review](schedules.md#whats-reviewed). The rule stays **Active**. If it has no entitlements left, it's marked **Grants nothing**: add others, turn it off or delete it.
 
 Change and removal requests don't lapse. If you proposed one yourself, as an owner or a Global Administrator, another administrator must decide it.
 
 ### Complete the review
 
-IAM, or someone with **Manage access reviews**, selects **Complete & apply**. Every item must be decided first, and no request may still be waiting. Undecided items go to the **IGA Global Administrators** after the due date. See [Overdue reviews](overdue.md).
+IAM, or someone with **Manage access reviews**, selects **Complete & apply**. Every item must be decided first, including changes to confirm, and no request may still be waiting. Undecided items go to the **IGA Global Administrators** after the due date. See [Overdue reviews](overdue.md).
 
 ## Change the intervals
 

@@ -11,8 +11,10 @@ Reviewers decide items as described in [Review who has access](../../user/review
 
 1. In the sidebar, select **Access reviews**.
 2. Select **Launch review**.
-3. Choose the **Application**, check the **Name**, and set **Due in (days)**: 1 to 90.
+3. Choose the **Application**, check the **Name**, and set **Due in (days)**: 7 to 60.
 4. Select **Launch**.
+
+An application can have only one open review. Complete it before you launch another.
 
 Application owners can launch reviews for their own applications too. You can also select **Launch now** on the [Review schedule](schedules.md).
 
@@ -39,7 +41,13 @@ You can give one undecided item to a specific reviewer, for example someone who 
 
 When every item is decided, select **Complete & apply**. Application owners can complete reviews of their own applications.
 
-**What happens next:** revoked access is removed from AD at once. Each person can see what was removed, and why, on **My access**. Mover reviews complete themselves when the last item is decided.
+**What happens next:** the remaining revoked access is removed from AD. High and Critical access was already removed when the reviewer revoked it. Each person can see what was removed, and why, on **My access**. Mover reviews complete themselves when the last item is decided.
+
+## Access a birthright rule also gives
+
+**Revoke** is turned off when an active [birthright rule](../birthright-rules.md) would give the access straight back. To remove it, [exclude the person from the rule](../directory/assign-and-revoke.md#automatic-birthright-access). That removes the access too, even if they had also requested it.
+
+If a rule starts to match after the reviewer decided, the access stays, and the audit log shows `review.revoke.failed` with the reason.
 
 ## Access held through a nested group
 
