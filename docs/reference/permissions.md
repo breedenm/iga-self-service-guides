@@ -39,7 +39,7 @@ These are the roles in the demo. Global Administrators can create others. ✓ me
 | Sign-in | **Manage sign-in** |
 | Email | **Manage email** |
 | Branding | **Manage branding** |
-| Audit log | **Read audit log**, or owning an application |
+| Audit log | **Read audit log**, or owning an application (only entries about that application) |
 
 ## Without any role
 

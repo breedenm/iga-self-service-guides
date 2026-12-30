@@ -62,6 +62,39 @@ You never review your own access. Your items show **Your own access**, and go to
 | **Manager** | A mover review: the person's manager decides. |
 | **Overdue: IAM** | The due date passed, so IAM decides. See [Deadlines](deadlines.md). |
 
+## Reviews of automatic-access rules
+
+Some access is given automatically by a rule, so it isn't in the review of your application. Instead, you review the rule, about once a year. High-risk access is reviewed every 6 months, in a review marked **High-risk access only**. These reviews are called **Birthright rule review**.
+
+Each row is one rule and the access it gives to one application. If a rule gives access to several applications, each application's owners review their own part. You see only the rows for applications you own or help look after.
+
+![A birthright rule review with one rule open](/img/user/rule-review.png)
+
+1. In the sidebar, select **Access reviews**.
+2. Select the **Birthright rule review** card, then **Mine**.
+3. Select the arrow at the start of a row to see the whole rule:
+   - **Who gets it**: the conditions a person must match
+   - **Access under review**, and anything else the rule gives
+   - **When someone stops matching**: what happens to their access
+   - **People who have it from this rule**. For more than 10 people, you see totals by department, employee type and job title. Select a total to list those people, or select **See all** to search or export the full list. If people were added since the last review, select **new since the last review** to see only them.
+   - **If it's taken out of the rule**: how many people would lose the access, and when
+4. Choose:
+   - **Keep** if everyone who matches should still get this access.
+   - **Request change** if some people should get it, but the rule isn't right. For example, contractors should be left out. Describe **What should change** in at least 10 characters, then select **Send to IAM**.
+   - **Request removal** if nobody should get it from this rule. Write a **Reason** of at least 10 characters, then select **Send to IAM**.
+
+**What happens next:** after a request, nothing changes yet. The row shows **Change requested** or **Removal requested**, and **Waiting for IAM**. You get an email when the IAM team has decided.
+
+- **Changed:** the IAM team edited the rule. The row shows what changed.
+- **Approved:** the rule stops giving this access, and people lose it as the row described. The rule stays on, along with anything else it gives.
+- **Rejected:** nothing changes. The row shows the reason.
+
+You can change your decision until the IAM team decides.
+
+:::tip Don't choose Keep if the rule is wrong
+**Keep** records that you agree with the rule as it is. If the wrong people match, or one person should be left out, choose **Request change**.
+:::
+
 ## Filters
 
 - **Mine**: undecided items you can decide.
@@ -71,7 +104,7 @@ You never review your own access. Your items show **Your own access**, and go to
 
 ## Finish the review
 
-When every item is decided, an application owner selects **Complete & apply**.
+When every item is decided, an application owner selects **Complete & apply**. For a **Birthright rule review**, the IAM team does this.
 
 **What happens next:** revoked access is removed. Each person sees what was removed, and your reason, on their [My access](../my-access.md) page, and they get an email. Kept access shows as **Confirmed** with the date.
 

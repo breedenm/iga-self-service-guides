@@ -20,9 +20,43 @@ Every 3 months by default. It lists:
 
 ## Birthright rule review
 
-Every year by default. Each enabled [birthright rule](../birthright-rules.md) is confirmed by the owners of the application it grants. Rules that span several applications go to IAM.
+Every year by default, and **every 6 months for High-risk access**. It covers each **Active** [birthright rule](../birthright-rules.md). Rules that are **Off** or in **Report only** aren't included, and neither are rules that grant nothing.
 
-**Revoke** turns the rule off. Its access is then removed according to the rule's removal setting.
+The 6-month review is named **Birthright rule review (High risk)** and lists only rules that give High-risk access. It isn't started when the full review is due, because that covers them too. Its interval can't be changed.
+
+There's one item for each rule and application, decided by that application's owners and delegates. A rule that spans two applications has two items, and each application's owners decide only on their own access. See [what they see](../../user/reviews/review-access.md#reviews-of-automatic-access-rules).
+
+- **Keep** confirms the access.
+- **Request change** asks IAM to edit the rule, for example because too many people match.
+- **Request removal** asks IAM to take that application's entitlements out of the rule. It never turns the rule off.
+
+### Handle a change request
+
+You need **Edit configuration**.
+
+1. In the sidebar, select **Pending changes**. The request shows **What should change**.
+2. Select **Open the rule**, then **Edit**, and make the change. If it would remove access from too many people, it needs a second administrator first.
+3. Go back to **Pending changes** and select **Mark as done**, then confirm.
+
+If you don't agree, select **Reject** and write a reason.
+
+**What happens next:** the owner gets an email with what changed, and the review shows it. You can't mark a request as done until who gets the access, what the rule gives, its exclusions, its mode or its removal setting has changed.
+
+### Decide a removal request
+
+You need **Edit configuration**.
+
+1. In the sidebar, select **Pending changes**.
+2. Read the request. It shows the access to remove, how many people lose it and when, what the rule still gives, and the owner's **Reason**.
+3. Select **Approve**, then confirm. Or select **Reject** and write a reason, which the owner sees.
+
+**What happens next:** if you approve, the entitlements leave the rule at once. People lose the access according to the rule's removal setting, unless another rule still gives it to them. The rule stays **Active**. If it has no entitlements left, it's marked **Grants nothing**: add others, turn it off or delete it.
+
+Change and removal requests don't lapse. If you proposed one yourself, as an owner or a Global Administrator, another administrator must decide it.
+
+### Complete the review
+
+IAM, or someone with **Manage access reviews**, selects **Complete & apply**. Every item must be decided first, and no request may still be waiting. Undecided items go to the **IGA Global Administrators** after the due date. See [Overdue reviews](overdue.md).
 
 ## Change the intervals
 

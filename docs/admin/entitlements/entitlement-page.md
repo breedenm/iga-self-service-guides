@@ -39,7 +39,7 @@ Every request for this entitlement.
 
 ### Configuration
 
-The approval chain, eligibility rules, birthright rules and SoD policies that use it. For IGA roles, also the permissions.
+The approval chain, eligibility rules, birthright rules and SoD policies that use it. Select a rule's name to open [its page](../birthright-rules.md#a-rules-page). For IGA roles, also the permissions.
 
 ### Activity
 

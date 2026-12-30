@@ -58,4 +58,6 @@ The attributes are read from AD. Hold your pointer over an attribute to see whic
 | **override** | Assigned with an override of an eligibility rule or SoD policy. |
 | *N***d** | Days left before the access ends. Red in the last 7 days. |
 
+Access from a birthright rule shows the rule's name. Select it to open [the rule's page](../birthright-rules.md#a-rules-page).
+
 The tab also lists **other AD groups** the person is in that aren't in the catalog.

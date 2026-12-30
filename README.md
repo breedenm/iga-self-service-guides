@@ -65,7 +65,7 @@ The build fails if any link, anchor or image is broken. If you see stale errors,
 
 Screenshots come from the running demo app, using headless Microsoft Edge.
 
-1. Start the app (in the app's own folder, `~/Development/bmhcc-iga-self-service`):
+1. Start the app (in the app's own folder, `~/Development/bmhcc/iga-self-service`):
 
    ```bash
    npx vite --port 5199 --strictPort
@@ -109,7 +109,7 @@ Run `npm run build` and copy `build/` to any web server. Each page is built as a
 
 ```bash
 docker build -t access-self-service-guide .
-docker run --rm -p 8080:8080 access-self-service-guide
+docker run --rm -p 8081:8080 access-self-service-guide
 ```
 
-The guide is then at http://localhost:8080.
+The guide is then at http://localhost:8081.

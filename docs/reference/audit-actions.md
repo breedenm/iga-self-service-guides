@@ -56,7 +56,7 @@ Each audit log entry has an **action**. The first part is its category, which yo
 | `birthright.grant` / `birthright.adopt` / `birthright.remove` | A rule gives, adopts or removes access. |
 | `birthright.removalScheduled` / `birthright.removalCancelled` | A grace-period removal starts or is cancelled. |
 | `birthright.exclude` | Someone is excluded from a rule. |
-| `birthright.rule.disable` | A rule is turned off, for example in a review. |
+| `birthright.rule.removeAccess` | IAM approves an application owner's request to take access out of a rule. |
 | `leaver.revoke` | A leaver's access is removed. |
 | `leaver.removalScheduled` / `leaver.removalCancelled` | A leaver hold period starts, or is cancelled when the account returns. |
 | `leaver.legalHold.place` / `leaver.legalHold.release` | A legal hold is placed or released. |
@@ -74,6 +74,7 @@ Each audit log entry has an **action**. The first part is its category, which yo
 | `config.role.permissions` / `config.role.demoted` | An IGA role's permissions change, or an entitlement moves out of the IGA application. |
 | `config.sod.create` / `config.sod.update` / `config.sod.delete` | SoD policies. |
 | `config.birthright.create` / `config.birthright.update` / `config.birthright.delete` | Birthright rules. |
+| `config.birthright.policy` | Birthright safeguards change. |
 | `config.leaver.update` / `config.mover.update` | Leaver and mover policies. |
 | `config.connector.update` / `config.connector.protect` / `config.connector.unprotect` | AD connection settings and protected groups. |
 | `config.email.update` / `config.branding.update` | Email and branding. |

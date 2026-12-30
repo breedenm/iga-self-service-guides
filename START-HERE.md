@@ -1,10 +1,10 @@
 # Prompt: build the user and admin guide
 
-Paste everything below the line into a new Claude Code session started in `~/Development/bmhcc-iga-self-service-guides/`.
+Paste everything below the line into a new Claude Code session started in `~/Development/bmhcc/iga-self-service-guides/`.
 
 ---
 
-Build a user and admin guide for **Access Self-Service**, an identity governance (IGA) web app. This folder is a new, separate project for the guide. The app itself is in `~/Development/bmhcc-iga-self-service`.
+Build a user and admin guide for **Access Self-Service**, an identity governance (IGA) web app. This folder is a new, separate project for the guide. The app itself is in `~/Development/bmhcc/iga-self-service`.
 
 ## What the app is
 

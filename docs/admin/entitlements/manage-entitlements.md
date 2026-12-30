@@ -58,6 +58,7 @@ Risk drives how carefully access is handled:
 | Overdue review, final deadline (default) | Kept and flagged *not reviewed* | Removed |
 | Leaver | Follows the leaver policy | Critical: always removed at once |
 | Access reviews | Reviewed on the application's schedule | Critical: always reviewed, even if the application's reviews are off |
+| [Birthright rules](../birthright-rules.md) | Allowed, reviewed yearly by default | High: reviewed every 6 months. Critical: not allowed |
 
 **Lowering** an entitlement's risk, or **deleting** a High or Critical entitlement, needs a second administrator. See [Pending changes](../basics/pending-changes.md).
 

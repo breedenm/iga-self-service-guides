@@ -14,6 +14,7 @@ Changes that could weaken a control, or hand out administrative power, aren't ap
 | IGA roles | Creating, editing or deleting an IGA role. |
 | The IGA application | Changing its owner group or delegates, or making someone an owner or delegate of it from the Directory. |
 | Entitlements | Lowering an entitlement's risk. Deleting a High or Critical entitlement. |
+| Birthright rules | Changing the safeguards. A rule change or deletion that would remove access from more people than the [circuit-breaker limit](../birthright-rules.md#safeguards). An application owner's request to [change a rule](../review-schedule/authority-and-birthright.md#handle-a-change-request) or [remove access](../review-schedule/authority-and-birthright.md#decide-a-removal-request) from it. |
 | SoD policies | Weakening a policy (block → exception, removing an entitlement, lowering severity, changing the exception approvers) or deleting one. |
 | Sign-in | Changing the tenant ID, client ID or account matching. Turning MFA off. Loosening administrator session limits. Changing or clearing the administrators' authentication context. |
 | AD connection | Removing a group from the protected-groups list. |
@@ -52,4 +53,4 @@ If you can't approve, hold your pointer over **Approve** to see why.
 
 - Each item can have only one open change.
 - If the item changed after the proposal, approval is refused. Propose it again.
-- Undecided changes lapse after **7 days**.
+- Undecided changes lapse after **7 days**. Requests from a birthright rule review don't lapse.

@@ -52,6 +52,26 @@ This is how *movers* (a job change) and *leavers* (an account disabled or expire
 
 **What happens next:** the app reacts as it would to a real change. For example, moving Emerson to Clinical Informatics starts a 14-day grace period before Nursing Documentation is removed. Depending on the [mover policy](../admin/leavers/movers.md), their manager may also get a mover review.
 
+## Try a birthright rule in Report only
+
+1. Sign in as **Avery Stone**, open **Birthright rules**, and select **Finance – GL inquiry**. It has run for 3 of 7 days. Its report shows what making it active would do.
+2. Select **Edit** and choose **Active**. The app won't let you save it yet. Close the editor.
+3. In **Directory**, open **Sasha Burke**, select **Simulate AD change**, and move them to **Finance**. The rule's report now says it would grant them the access, but nothing changes.
+4. Under **Demo**, choose **Advance 7 days**. Then make the rule **Active**.
+5. Set **IT employees – remote access** to **Off**. This removes access from more people than the circuit-breaker limit, so it goes to **Pending changes**. **Jordan Lee** can approve it.
+
+## Review a birthright rule as an application owner
+
+1. Sign in as **Avery Stone** and open **Review schedule**. Under **Approval authority and birthright rules**, select **Launch now** on the **Birthright rules** row. If it says **Running**, a review is already open.
+2. Switch to **Skyler Reed**, who owns *Remote Access VPN*. Open **Access reviews** and the **Birthright rule review** card.
+3. Select the arrow on *IT employees – remote access* to see the whole rule.
+4. Select **Request removal**, write a reason, and select **Send to IAM**.
+5. Switch back to **Avery**, open **Pending changes**, and select **Approve**.
+
+**What happens next:** six people lose *Standard VPN*. The rule is still **Active**, and is marked **Grants nothing**.
+
+To show **Request change** instead, use *Finance – department share* and ask to leave out contractors. As Avery, select **Open the rule**, add the criterion *Employee type is one of Employee*, and then select **Mark as done**.
+
 ## Pretend someone changed a group directly in AD
 
 This creates [AD drift](../admin/ad-drift.md).

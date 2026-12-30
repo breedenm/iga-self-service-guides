@@ -9,6 +9,7 @@ If you own an application, or help look after one as a *delegate*, you have a fe
 
 - approve requests for your application. See [Approve or reject a request](approvals/approve-a-request.md).
 - review who has access to it. See [Review who has access](reviews/review-access.md).
+- confirm the rules that give access to your application automatically. See [Confirm automatic-access rules](#confirm-automatic-access-rules).
 - keep an eye on it from its own page.
 
 Your **Home** page shows a badge such as **Owner: Finance ERP** or **Delegate: Finance ERP**.
@@ -55,6 +56,12 @@ Reviews usually start on a schedule. You can also start one.
 
 **What happens next:** the review starts at once. The reviewers get an email. It includes everyone who has access to the application, except automatic access. The next scheduled review is counted from this one.
 
+## Confirm automatic-access rules
+
+Some access is given automatically, for example to everyone in a department. About once a year, you confirm that each of these rules for your application is still right. The review is called **Birthright rule review**. See [Reviews of automatic-access rules](reviews/review-access.md#reviews-of-automatic-access-rules).
+
+You can keep the access in the rule, or ask the IAM team to change the rule or take the access out. High-risk access is checked every 6 months. You can't change a rule yourself, or who qualifies for access. Contact your IAM team for that.
+
 ## The Audit log
 
-Application owners can open the **Audit log**, under **Governance** in the sidebar. It lists every change: who made it, when and why. See [Audit log and exports](../admin/audit-log.md).
+Application owners can open the **Audit log**, under **Governance** in the sidebar. It lists the changes to the applications you own, and your own actions: who did what, when and why. You don't see other applications' entries. To see the full log, ask your IAM team. See [Audit log and exports](../admin/audit-log.md).

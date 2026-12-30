@@ -30,7 +30,7 @@ A group is protected when:
 3. **An administrator added it to the protected-groups list.** Use this for groups that are privileged in other ways, such as:
    - Exchange administrative groups
    - groups given rights by Group Policy
-   - groups synced to Entra ID that grant Entra or Azure roles
+   - synced groups that hold Azure roles, or access to privileged cloud apps
    - Conditional Access **MFA-exclusion** groups
 
 Where protected groups are enforced:

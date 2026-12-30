@@ -35,6 +35,9 @@ sidebar_position: 1
 **Break-glass account**
 : An emergency account, held by a named custodian, for signing in when single sign-on doesn't work.
 
+**Circuit-breaker limit**
+: The most people one birthright rule change can remove access from before a second administrator must approve it.
+
 **Custodian**
 : The person who holds a break-glass account's password and authenticator.
 
@@ -97,6 +100,9 @@ sidebar_position: 1
 
 **Renewal**
 : A request to extend the end date of time-bound access.
+
+**Report only**
+: A birthright rule mode. The rule shows what it would do, but changes nothing.
 
 **Risk level**
 : Low, Medium, High or Critical. Drives how carefully access is handled.
